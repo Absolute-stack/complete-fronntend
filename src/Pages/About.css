@@ -1,0 +1,27 @@
+.about-intro-top {
+  display: grid;
+  grid-template-columns: 0.5fr 1fr;
+  place-items: center;
+  gap: 2rem;
+}
+
+.about-flow > * + * {
+  margin-block-start: 1rem;
+}
+
+.about-intro-img-holder img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-points-wrapper {
+  justify-content: center;
+}
+
+.about-point-container {
+  border: 2px solid lightgray;
+  padding: 1rem;
+  box-shadow: rgba(17, 17, 26, 0.1) 0px 4px 16px,
+    rgba(17, 17, 26, 0.1) 0px 8px 24px, rgba(17, 17, 26, 0.1) 0px 16px 56px;
+}

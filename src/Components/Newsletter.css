@@ -1,0 +1,19 @@
+.newsletter-h2 {
+  font-size: 3rem;
+  font-weight: 300;
+}
+.newsletter-input-container {
+  justify-content: center;
+  margin-inline: auto;
+}
+
+.newsletter-input {
+  width: 70%;
+  border: 1px solid black;
+  height: 47px;
+  padding-inline-start: 2rem;
+  font-size: 1.1rem;
+  box-shadow: rgba(0, 0, 0, 0.25) 0px 0.0625em 0.0625em,
+    rgba(0, 0, 0, 0.25) 0px 0.125em 0.5em,
+    rgba(255, 255, 255, 0.1) 0px 0px 0px 1px inset;
+}

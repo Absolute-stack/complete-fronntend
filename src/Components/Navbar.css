@@ -1,0 +1,74 @@
+.nav-link-mid {
+  position: relative;
+  font-size: 1.3rem;
+}
+
+.nav-link-mid::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  height: 3px;
+  width: 50%;
+  border-radius: 10px;
+  background: transparent;
+  margin-inline: auto;
+  left: 50%;
+  transform: translateX(-50%);
+  transition: 0.4s cubic-bezier(0.17, 0.67, 1, 0.45);
+  transform-origin: left;
+}
+
+.nav-link-mid.active::after {
+  background: black;
+}
+
+.nav-profile-container {
+  position: relative;
+}
+
+.nav-profile-container ul {
+  position: absolute;
+  margin-block-start: 0.5rem;
+  width: max-content;
+  padding: 1rem 2rem;
+  border-radius: 0.1rem;
+  left: -700%;
+  background-color: rgb(164, 156, 156);
+  color: rgb(232, 232, 232);
+  box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px,
+    rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+  cursor: pointer;
+  visibility: hidden;
+  opacity: 0;
+  transition: 0.4s ease-out;
+}
+
+.nav-profile-container:where(:hover, :focus-visible) ul {
+  visibility: visible;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.quick-links {
+  transition: 0.25s ease;
+}
+
+.quick-links:where(:hover, :focus) {
+  color: lightskyblue;
+}
+
+.nav-cart-container {
+  position: relative;
+}
+
+.cart-number {
+  position: absolute;
+  bottom: -5px;
+  right: -5px;
+  font-weight: 700;
+  border-radius: 50%;
+  padding: 0.05rem 0.25rem;
+  background: black;
+  color: white;
+  font-size: 0.6rem;
+}

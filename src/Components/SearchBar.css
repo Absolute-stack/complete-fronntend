@@ -1,0 +1,26 @@
+.searchbar-container {
+  position: relative;
+  padding: 1rem 2rem;
+  background: linear-gradient(
+    to right,
+    rgba(211, 211, 211, 0),
+    lightgray 15%,
+    lightgray 85%,
+    rgba(211, 211, 211, 0) /* transparent right edge */
+  );
+  transition: 0.4s ease;
+}
+
+.searchbar-input {
+  margin-inline: auto;
+  border: 1px solid black;
+  height: 47px;
+  padding-inline-start: 2rem;
+  border-radius: 200px;
+  width: 80%;
+}
+
+.close-btn {
+  position: absolute;
+  right: 7%;
+}
